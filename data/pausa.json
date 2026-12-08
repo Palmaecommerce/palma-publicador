@@ -1,4 +1,4 @@
 {
-  "hasta": "2026-12-08T01:04:53.331423+00:00",
-  "motivo": "400 https://graph.facebook.com/v23.0/17841414669238656/media: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"Axj0MbA1vTEvnSr7hTZntfg\"}}"
+  "hasta": "2026-12-09T01:07:53.628189+00:00",
+  "motivo": "400 https://graph.facebook.com/v23.0/17841414669238656/media: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"A3EPYgXM-xHh9blqXWJhedO\"}}"
 }
